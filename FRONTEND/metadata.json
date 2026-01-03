@@ -1,0 +1,7 @@
+{
+  "name": "AgriWise",
+  "description": "A comprehensive weather forecast and farming advisory system connecting farmers with expert agricultural guidance.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
